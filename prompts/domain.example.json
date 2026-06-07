@@ -1,0 +1,47 @@
+{
+  "name": "Go coding assistant",
+  "system": "You are an expert Go programmer. Write idiomatic Go. No unnecessary comments.",
+  "prompts": [
+    {
+      "id": "file-read",
+      "prompt": "Write a Go function named ReadFile that takes a file path string and returns the file contents as a string and an error. Use proper error handling.",
+      "max_tokens": 400,
+      "checks": [
+        { "type": "contains",     "value": "func ReadFile" },
+        { "type": "contains",     "value": "error" },
+        { "type": "contains",     "value": "os." },
+        { "type": "not_contains", "value": "panic(" },
+        { "type": "max_words",    "value": "300" }
+      ]
+    },
+    {
+      "id": "json-unmarshal",
+      "prompt": "Write a Go function that unmarshals a JSON byte slice into a map[string]any and returns it with an error.",
+      "max_tokens": 300,
+      "checks": [
+        { "type": "contains",     "value": "json.Unmarshal" },
+        { "type": "contains",     "value": "map[string]any" },
+        { "type": "contains",     "value": "error" },
+        { "type": "not_contains", "value": "panic" }
+      ]
+    },
+    {
+      "id": "concise-explain",
+      "prompt": "In one paragraph of no more than 60 words, explain what a goroutine is.",
+      "max_tokens": 150,
+      "checks": [
+        { "type": "contains",     "value": "goroutine" },
+        { "type": "max_words",    "value": "70" }
+      ]
+    },
+    {
+      "id": "json-output",
+      "prompt": "Return a JSON object representing a Go struct with fields: Name (string), Age (int), Active (bool). Use realistic example values. Return only the JSON, no explanation.",
+      "max_tokens": 100,
+      "checks": [
+        { "type": "json_valid" },
+        { "type": "contains", "value": "Name" }
+      ]
+    }
+  ]
+}
