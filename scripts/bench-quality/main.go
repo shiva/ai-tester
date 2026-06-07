@@ -49,6 +49,7 @@ import (
 	"strings"
 	"time"
 
+	"github.com/shiva/ai-tester/shared/hardware"
 	"github.com/shiva/ai-tester/shared/output"
 	"github.com/shiva/ai-tester/shared/provider"
 )
@@ -290,7 +291,7 @@ func main() {
 		Provider:  p.Name(),
 		Model:     *model,
 		Metrics:   summaryMetrics,
-		Meta:      map[string]any{"type": "summary"},
+		Meta:      map[string]any{"type": "summary", "hw": hardware.Detect()},
 	}); err != nil {
 		log.Printf("write summary: %v", err)
 	}

@@ -45,6 +45,7 @@ import (
 	"strings"
 	"time"
 
+	"github.com/shiva/ai-tester/shared/hardware"
 	"github.com/shiva/ai-tester/shared/output"
 	"github.com/shiva/ai-tester/shared/provider"
 )
@@ -95,9 +96,11 @@ func main() {
 		os.Exit(1)
 	}
 
+	hw := hardware.Detect()
+
 	var (
-		p       provider.Provider
-		ollama  *provider.Ollama
+		p      provider.Provider
+		ollama *provider.Ollama
 	)
 	switch *providerName {
 	case "ollama":
@@ -173,6 +176,16 @@ func main() {
 				pt.name, "σ", stddev(ttfts), stddev(tpss), stddev(latencies))
 		}
 		fmt.Println()
+	}
+
+	if err := w.Write(output.Result{
+		Benchmark: "bench-speed",
+		Provider:  p.Name(),
+		Model:     *model,
+		Metrics:   map[string]any{},
+		Meta:      map[string]any{"type": "summary", "hw": hw},
+	}); err != nil {
+		log.Printf("write summary: %v", err)
 	}
 
 	if ollama != nil && !*noUnload {

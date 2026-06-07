@@ -43,12 +43,13 @@ Kept separate so each can be run independently and results don't mix concerns in
 
 ---
 
-## JSONL output, no dashboard
+## JSONL output + generated HTML dashboard
 
-One JSON object per line in `results/YYYY-MM-DD/<benchmark>.jsonl`. Chosen over:
-- Single JSON file: append-safe without parsing the whole file
-- SQLite: overkill until there's enough data to query
-- Dashboard: YAGNI until results accumulate
+One JSON object per line in `results/YYYY-MM-DD/<benchmark>.jsonl`. `scripts/report` reads all JSONL files and emits `docs/index.html`, deployed via GitHub Pages.
+
+- JSONL stays append-safe and grep-friendly; the report layer is read-only
+- Chart.js loaded via CDN — only external dep, HTML side only; Go stays stdlib
+- `results/` now tracked in git (previously gitignored) so CI has history to render
 
 ---
 

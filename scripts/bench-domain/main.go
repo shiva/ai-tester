@@ -70,6 +70,7 @@ import (
 	"strings"
 	"time"
 
+	"github.com/shiva/ai-tester/shared/hardware"
 	"github.com/shiva/ai-tester/shared/output"
 	"github.com/shiva/ai-tester/shared/provider"
 )
@@ -285,7 +286,7 @@ func main() {
 			"prompts_passed": totalPass,
 			"prompts_total":  len(suite.Prompts),
 		},
-		Meta: map[string]any{"type": "summary", "suite": suite.Name},
+		Meta: map[string]any{"type": "summary", "suite": suite.Name, "hw": hardware.Detect()},
 	})
 
 	if *providerName == "ollama" && !*noUnload {
