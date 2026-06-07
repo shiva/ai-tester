@@ -60,3 +60,377 @@
 {"timestamp":"2026-06-07T18:04:55.474407Z","benchmark":"bench-quality","provider":"ollama","model":"qwen3.6:latest","metrics":{"pass":false},"meta":{"id":"r09","type":"reasoning","want":"false"}}
 {"timestamp":"2026-06-07T18:04:55.477025Z","benchmark":"bench-quality","provider":"ollama","model":"qwen3.6:latest","metrics":{"pass":false},"meta":{"id":"r10","type":"reasoning","want":"9"}}
 {"timestamp":"2026-06-07T18:04:55.47708Z","benchmark":"bench-quality","provider":"ollama","model":"qwen3.6:latest","metrics":{"exact_match":0,"format_pass":0,"overall_score":0,"reasoning_pass":0},"meta":{"type":"summary"}}
+{"timestamp":"2026-06-07T18:41:31.527382Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"pass":true},"meta":{"id":"f01","type":"factual","want":"paris"}}
+{"timestamp":"2026-06-07T18:43:27.31449Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"pass":false},"meta":{"id":"f02","type":"factual","want":"h2o"}}
+{"timestamp":"2026-06-07T18:46:57.044187Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"pass":true},"meta":{"id":"f01","type":"factual","want":"paris"}}
+{"timestamp":"2026-06-07T18:47:02.082555Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"pass":false},"meta":{"id":"f02","type":"factual","want":"h2o"}}
+{"timestamp":"2026-06-07T18:47:10.028482Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"pass":true},"meta":{"id":"f03","type":"factual","want":"1945"}}
+{"timestamp":"2026-06-07T18:47:15.729246Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"pass":true},"meta":{"id":"f04","type":"factual","want":"12"}}
+{"timestamp":"2026-06-07T18:47:21.892211Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"pass":true},"meta":{"id":"f05","type":"factual","want":"shakespeare"}}
+{"timestamp":"2026-06-07T18:47:23.292063Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"pass":false},"meta":{"id":"f06","type":"factual","want":"299792458"}}
+{"timestamp":"2026-06-07T18:47:30.177546Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"pass":false},"meta":{"id":"f07","type":"factual","want":"6"}}
+{"timestamp":"2026-06-07T18:47:36.861358Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"pass":true},"meta":{"id":"f08","type":"factual","want":"c"}}
+{"timestamp":"2026-06-07T18:47:45.999467Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"pass":true},"meta":{"id":"f09","type":"factual","want":"hypertext transfer protocol"}}
+{"timestamp":"2026-06-07T18:47:56.366147Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"pass":true},"meta":{"id":"f10","type":"factual","want":"mitochondria"}}
+{"timestamp":"2026-06-07T18:48:03.278868Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"pass":true},"meta":{"id":"f11","type":"factual","want":"2009"}}
+{"timestamp":"2026-06-07T18:48:14.138373Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"pass":false},"meta":{"id":"f12","type":"factual","want":"1024"}}
+{"timestamp":"2026-06-07T18:48:21.027837Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"pass":true},"meta":{"id":"f13","type":"factual","want":"central processing unit"}}
+{"timestamp":"2026-06-07T18:48:31.568551Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"pass":true},"meta":{"id":"f14","type":"factual","want":"100"}}
+{"timestamp":"2026-06-07T18:48:42.652782Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"pass":true},"meta":{"id":"f15","type":"factual","want":"quicksort"}}
+{"timestamp":"2026-06-07T18:48:46.56228Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt01","type":"format"}}
+{"timestamp":"2026-06-07T18:48:49.81039Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt02","type":"format"}}
+{"timestamp":"2026-06-07T18:48:53.743702Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt03","type":"format"}}
+{"timestamp":"2026-06-07T18:48:54.874243Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt04","type":"format"}}
+{"timestamp":"2026-06-07T18:48:57.864723Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt05","type":"format"}}
+{"timestamp":"2026-06-07T18:49:01.946753Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"pass":true},"meta":{"id":"r01","type":"reasoning","want":"yes"}}
+{"timestamp":"2026-06-07T18:49:03.464971Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"pass":true},"meta":{"id":"r02","type":"reasoning","want":"24"}}
+{"timestamp":"2026-06-07T18:49:15.042036Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"pass":true},"meta":{"id":"r03","type":"reasoning","want":"5"}}
+{"timestamp":"2026-06-07T18:49:26.29774Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"pass":true},"meta":{"id":"r04","type":"reasoning","want":"equal"}}
+{"timestamp":"2026-06-07T18:49:37.886874Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"pass":false},"meta":{"id":"r05","type":"reasoning","want":"5"}}
+{"timestamp":"2026-06-07T18:49:49.458664Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"pass":true},"meta":{"id":"r06","type":"reasoning","want":"yes"}}
+{"timestamp":"2026-06-07T18:49:51.016397Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"pass":true},"meta":{"id":"r07","type":"reasoning","want":"32"}}
+{"timestamp":"2026-06-07T18:49:52.326983Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"pass":true},"meta":{"id":"r08","type":"reasoning","want":"18"}}
+{"timestamp":"2026-06-07T18:50:03.866903Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"pass":true},"meta":{"id":"r09","type":"reasoning","want":"false"}}
+{"timestamp":"2026-06-07T18:50:05.404116Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"pass":true},"meta":{"id":"r10","type":"reasoning","want":"9"}}
+{"timestamp":"2026-06-07T18:50:05.456989Z","benchmark":"bench-quality","provider":"ollama","model":"phi4:14b","metrics":{"exact_match":0.7333333333333333,"format_pass":1,"overall_score":0.8533333333333333,"reasoning_pass":0.9},"meta":{"hw":{"model":"Mac16,10","chip":"Apple M4","mem_gb":16,"os":"macOS 15.7.8","arch":"arm64"},"type":"summary"}}
+{"timestamp":"2026-06-07T18:58:42.742433Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"pass":false},"meta":{"id":"f01","type":"factual","want":"paris"}}
+{"timestamp":"2026-06-07T18:58:45.240426Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"pass":false},"meta":{"id":"f02","type":"factual","want":"h2o"}}
+{"timestamp":"2026-06-07T18:58:57.609459Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"pass":false},"meta":{"id":"f03","type":"factual","want":"1945"}}
+{"timestamp":"2026-06-07T18:59:10.059466Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"pass":false},"meta":{"id":"f04","type":"factual","want":"12"}}
+{"timestamp":"2026-06-07T18:59:22.275256Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"pass":false},"meta":{"id":"f05","type":"factual","want":"shakespeare"}}
+{"timestamp":"2026-06-07T18:59:34.959268Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"pass":false},"meta":{"id":"f06","type":"factual","want":"299792458"}}
+{"timestamp":"2026-06-07T18:59:47.209524Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"pass":false},"meta":{"id":"f07","type":"factual","want":"6"}}
+{"timestamp":"2026-06-07T18:59:59.612563Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"pass":false},"meta":{"id":"f08","type":"factual","want":"c"}}
+{"timestamp":"2026-06-07T19:00:03.093308Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"pass":true},"meta":{"id":"f09","type":"factual","want":"hypertext transfer protocol"}}
+{"timestamp":"2026-06-07T19:00:09.225699Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"pass":true},"meta":{"id":"f10","type":"factual","want":"mitochondria"}}
+{"timestamp":"2026-06-07T19:00:21.643377Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"pass":false},"meta":{"id":"f11","type":"factual","want":"2009"}}
+{"timestamp":"2026-06-07T19:00:34.244685Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"pass":false},"meta":{"id":"f12","type":"factual","want":"1024"}}
+{"timestamp":"2026-06-07T19:00:46.359465Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"pass":false},"meta":{"id":"f13","type":"factual","want":"central processing unit"}}
+{"timestamp":"2026-06-07T19:00:58.860048Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"pass":false},"meta":{"id":"f14","type":"factual","want":"100"}}
+{"timestamp":"2026-06-07T19:01:11.695019Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"pass":false},"meta":{"id":"f15","type":"factual","want":"quicksort"}}
+{"timestamp":"2026-06-07T19:01:31.430904Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt01","type":"format"}}
+{"timestamp":"2026-06-07T19:01:56.412548Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"fail_reason":"numbered list: found 0/5 items","pass":false},"meta":{"id":"fmt02","type":"format"}}
+{"timestamp":"2026-06-07T19:02:19.663942Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt03","type":"format"}}
+{"timestamp":"2026-06-07T19:02:44.181099Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"fail_reason":"regex \"(?i)^(yes|no)\\\\b\" did not match","pass":false},"meta":{"id":"fmt04","type":"format"}}
+{"timestamp":"2026-06-07T19:03:09.65199Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"fail_reason":"word count 0 \u003c min 5","pass":false},"meta":{"id":"fmt05","type":"format"}}
+{"timestamp":"2026-06-07T19:03:23.394449Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"pass":false},"meta":{"id":"r01","type":"reasoning","want":"yes"}}
+{"timestamp":"2026-06-07T19:03:36.861323Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"pass":false},"meta":{"id":"r02","type":"reasoning","want":"24"}}
+{"timestamp":"2026-06-07T19:03:51.161139Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"pass":false},"meta":{"id":"r03","type":"reasoning","want":"5"}}
+{"timestamp":"2026-06-07T19:04:04.461371Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"pass":false},"meta":{"id":"r04","type":"reasoning","want":"equal"}}
+{"timestamp":"2026-06-07T19:04:18.64538Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"pass":false},"meta":{"id":"r05","type":"reasoning","want":"5"}}
+{"timestamp":"2026-06-07T19:04:32.761437Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"pass":false},"meta":{"id":"r06","type":"reasoning","want":"yes"}}
+{"timestamp":"2026-06-07T19:04:46.178251Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"pass":false},"meta":{"id":"r07","type":"reasoning","want":"32"}}
+{"timestamp":"2026-06-07T19:04:59.477551Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"pass":false},"meta":{"id":"r08","type":"reasoning","want":"18"}}
+{"timestamp":"2026-06-07T19:05:12.863243Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"pass":false},"meta":{"id":"r09","type":"reasoning","want":"false"}}
+{"timestamp":"2026-06-07T19:05:26.365393Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"pass":false},"meta":{"id":"r10","type":"reasoning","want":"9"}}
+{"timestamp":"2026-06-07T19:05:26.401653Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:14b","metrics":{"exact_match":0.13333333333333333,"format_pass":0.4,"overall_score":0.13333333333333336,"reasoning_pass":0},"meta":{"hw":{"model":"Mac16,10","chip":"Apple M4","mem_gb":16,"os":"macOS 15.7.8","arch":"arm64"},"type":"summary"}}
+{"timestamp":"2026-06-07T19:25:20.677433Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"pass":false},"meta":{"id":"f01","type":"factual","want":"paris"}}
+{"timestamp":"2026-06-07T19:25:25.946376Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"pass":false},"meta":{"id":"f02","type":"factual","want":"h2o"}}
+{"timestamp":"2026-06-07T19:25:31.211452Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"pass":false},"meta":{"id":"f03","type":"factual","want":"1945"}}
+{"timestamp":"2026-06-07T19:25:36.489387Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"pass":false},"meta":{"id":"f04","type":"factual","want":"12"}}
+{"timestamp":"2026-06-07T19:25:41.752639Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"pass":false},"meta":{"id":"f05","type":"factual","want":"shakespeare"}}
+{"timestamp":"2026-06-07T19:25:47.078643Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"pass":false},"meta":{"id":"f06","type":"factual","want":"299792458"}}
+{"timestamp":"2026-06-07T19:25:52.346903Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"pass":false},"meta":{"id":"f07","type":"factual","want":"6"}}
+{"timestamp":"2026-06-07T19:25:57.617049Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"pass":false},"meta":{"id":"f08","type":"factual","want":"c"}}
+{"timestamp":"2026-06-07T19:25:59.538738Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"pass":true},"meta":{"id":"f09","type":"factual","want":"hypertext transfer protocol"}}
+{"timestamp":"2026-06-07T19:26:04.880722Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"pass":false},"meta":{"id":"f10","type":"factual","want":"mitochondria"}}
+{"timestamp":"2026-06-07T19:26:10.162135Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"pass":false},"meta":{"id":"f11","type":"factual","want":"2009"}}
+{"timestamp":"2026-06-07T19:26:15.461515Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"pass":false},"meta":{"id":"f12","type":"factual","want":"1024"}}
+{"timestamp":"2026-06-07T19:26:18.242674Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"pass":true},"meta":{"id":"f13","type":"factual","want":"central processing unit"}}
+{"timestamp":"2026-06-07T19:26:23.533243Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"pass":false},"meta":{"id":"f14","type":"factual","want":"100"}}
+{"timestamp":"2026-06-07T19:26:28.90149Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"pass":false},"meta":{"id":"f15","type":"factual","want":"quicksort"}}
+{"timestamp":"2026-06-07T19:26:39.566934Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt01","type":"format"}}
+{"timestamp":"2026-06-07T19:26:49.909759Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt02","type":"format"}}
+{"timestamp":"2026-06-07T19:27:00.393752Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt03","type":"format"}}
+{"timestamp":"2026-06-07T19:27:10.80087Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"fail_reason":"regex \"(?i)^(yes|no)\\\\b\" did not match","pass":false},"meta":{"id":"fmt04","type":"format"}}
+{"timestamp":"2026-06-07T19:27:21.205688Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"fail_reason":"word count 0 \u003c min 5","pass":false},"meta":{"id":"fmt05","type":"format"}}
+{"timestamp":"2026-06-07T19:27:26.609Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"pass":false},"meta":{"id":"r01","type":"reasoning","want":"yes"}}
+{"timestamp":"2026-06-07T19:27:32.035881Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"pass":false},"meta":{"id":"r02","type":"reasoning","want":"24"}}
+{"timestamp":"2026-06-07T19:27:37.565825Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"pass":false},"meta":{"id":"r03","type":"reasoning","want":"5"}}
+{"timestamp":"2026-06-07T19:27:42.938189Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"pass":false},"meta":{"id":"r04","type":"reasoning","want":"equal"}}
+{"timestamp":"2026-06-07T19:27:48.469551Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"pass":false},"meta":{"id":"r05","type":"reasoning","want":"5"}}
+{"timestamp":"2026-06-07T19:27:53.988044Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"pass":false},"meta":{"id":"r06","type":"reasoning","want":"yes"}}
+{"timestamp":"2026-06-07T19:27:59.376146Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"pass":false},"meta":{"id":"r07","type":"reasoning","want":"32"}}
+{"timestamp":"2026-06-07T19:28:04.748624Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"pass":false},"meta":{"id":"r08","type":"reasoning","want":"18"}}
+{"timestamp":"2026-06-07T19:28:10.118971Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"pass":false},"meta":{"id":"r09","type":"reasoning","want":"false"}}
+{"timestamp":"2026-06-07T19:28:15.495093Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"pass":false},"meta":{"id":"r10","type":"reasoning","want":"9"}}
+{"timestamp":"2026-06-07T19:28:15.534774Z","benchmark":"bench-quality","provider":"ollama","model":"deepseek-r1:7b","metrics":{"exact_match":0.13333333333333333,"format_pass":0.6,"overall_score":0.17333333333333334,"reasoning_pass":0},"meta":{"hw":{"model":"Mac16,10","chip":"Apple M4","mem_gb":16,"os":"macOS 15.7.8","arch":"arm64"},"type":"summary"}}
+{"timestamp":"2026-06-07T19:35:32.934148Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"pass":true},"meta":{"id":"f01","type":"factual","want":"paris"}}
+{"timestamp":"2026-06-07T19:35:33.599003Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"pass":true},"meta":{"id":"f02","type":"factual","want":"h2o"}}
+{"timestamp":"2026-06-07T19:35:34.312569Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"pass":true},"meta":{"id":"f03","type":"factual","want":"1945"}}
+{"timestamp":"2026-06-07T19:35:35.118334Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"pass":true},"meta":{"id":"f04","type":"factual","want":"12"}}
+{"timestamp":"2026-06-07T19:35:36.01426Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"pass":true},"meta":{"id":"f05","type":"factual","want":"shakespeare"}}
+{"timestamp":"2026-06-07T19:35:36.633344Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"pass":true},"meta":{"id":"f06","type":"factual","want":"299792458"}}
+{"timestamp":"2026-06-07T19:35:37.208823Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"pass":true},"meta":{"id":"f07","type":"factual","want":"6"}}
+{"timestamp":"2026-06-07T19:35:38.516473Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"pass":true},"meta":{"id":"f08","type":"factual","want":"c"}}
+{"timestamp":"2026-06-07T19:35:39.781698Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"pass":true},"meta":{"id":"f09","type":"factual","want":"hypertext transfer protocol"}}
+{"timestamp":"2026-06-07T19:35:40.494116Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"pass":false},"meta":{"id":"f10","type":"factual","want":"mitochondria"}}
+{"timestamp":"2026-06-07T19:35:41.351465Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"pass":false},"meta":{"id":"f11","type":"factual","want":"2009"}}
+{"timestamp":"2026-06-07T19:35:42.432981Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"pass":true},"meta":{"id":"f12","type":"factual","want":"1024"}}
+{"timestamp":"2026-06-07T19:35:43.88223Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"pass":true},"meta":{"id":"f13","type":"factual","want":"central processing unit"}}
+{"timestamp":"2026-06-07T19:35:44.871814Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"pass":true},"meta":{"id":"f14","type":"factual","want":"100"}}
+{"timestamp":"2026-06-07T19:35:46.184899Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"pass":true},"meta":{"id":"f15","type":"factual","want":"quicksort"}}
+{"timestamp":"2026-06-07T19:35:47.3573Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt01","type":"format"}}
+{"timestamp":"2026-06-07T19:35:48.436943Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt02","type":"format"}}
+{"timestamp":"2026-06-07T19:35:49.248018Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt03","type":"format"}}
+{"timestamp":"2026-06-07T19:35:49.507293Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt04","type":"format"}}
+{"timestamp":"2026-06-07T19:35:50.595985Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt05","type":"format"}}
+{"timestamp":"2026-06-07T19:35:51.029133Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"pass":true},"meta":{"id":"r01","type":"reasoning","want":"yes"}}
+{"timestamp":"2026-06-07T19:35:51.470672Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"pass":true},"meta":{"id":"r02","type":"reasoning","want":"24"}}
+{"timestamp":"2026-06-07T19:35:51.90667Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"pass":true},"meta":{"id":"r03","type":"reasoning","want":"5"}}
+{"timestamp":"2026-06-07T19:35:52.296815Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"pass":true},"meta":{"id":"r04","type":"reasoning","want":"equal"}}
+{"timestamp":"2026-06-07T19:35:52.688767Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"pass":true},"meta":{"id":"r05","type":"reasoning","want":"5"}}
+{"timestamp":"2026-06-07T19:35:53.125901Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"pass":true},"meta":{"id":"r06","type":"reasoning","want":"yes"}}
+{"timestamp":"2026-06-07T19:35:53.566778Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"pass":true},"meta":{"id":"r07","type":"reasoning","want":"32"}}
+{"timestamp":"2026-06-07T19:35:53.996919Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"pass":true},"meta":{"id":"r08","type":"reasoning","want":"18"}}
+{"timestamp":"2026-06-07T19:35:54.529604Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"pass":false},"meta":{"id":"r09","type":"reasoning","want":"false"}}
+{"timestamp":"2026-06-07T19:35:54.925143Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"pass":true},"meta":{"id":"r10","type":"reasoning","want":"9"}}
+{"timestamp":"2026-06-07T19:35:54.967389Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5-coder:7b","metrics":{"exact_match":0.8666666666666667,"format_pass":1,"overall_score":0.9066666666666667,"reasoning_pass":0.9},"meta":{"hw":{"model":"Mac16,10","chip":"Apple M4","mem_gb":16,"os":"macOS 15.7.8","arch":"arm64"},"type":"summary"}}
+{"timestamp":"2026-06-07T19:39:25.039709Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"pass":true},"meta":{"id":"f01","type":"factual","want":"paris"}}
+{"timestamp":"2026-06-07T19:40:06.804585Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"pass":true},"meta":{"id":"f02","type":"factual","want":"h2o"}}
+{"timestamp":"2026-06-07T19:40:48.747703Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"pass":true},"meta":{"id":"f03","type":"factual","want":"1945"}}
+{"timestamp":"2026-06-07T19:41:44.684315Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"pass":true},"meta":{"id":"f04","type":"factual","want":"12"}}
+{"timestamp":"2026-06-07T19:47:32.857271Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"pass":true},"meta":{"id":"f05","type":"factual","want":"shakespeare"}}
+{"timestamp":"2026-06-07T19:49:11.497946Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"pass":false},"meta":{"id":"f06","type":"factual","want":"299792458"}}
+{"timestamp":"2026-06-07T19:49:50.118119Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"pass":false},"meta":{"id":"f07","type":"factual","want":"6"}}
+{"timestamp":"2026-06-07T19:50:35.977595Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"pass":true},"meta":{"id":"f08","type":"factual","want":"c"}}
+{"timestamp":"2026-06-07T19:52:51.576296Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"pass":true},"meta":{"id":"f09","type":"factual","want":"hypertext transfer protocol"}}
+{"timestamp":"2026-06-07T19:58:49.892474Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"pass":true},"meta":{"id":"f10","type":"factual","want":"mitochondria"}}
+{"timestamp":"2026-06-07T19:59:45.355933Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"pass":true},"meta":{"id":"f11","type":"factual","want":"2009"}}
+{"timestamp":"2026-06-07T20:01:04.165764Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"pass":false},"meta":{"id":"f12","type":"factual","want":"1024"}}
+{"timestamp":"2026-06-07T20:04:30.902604Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"pass":true},"meta":{"id":"f13","type":"factual","want":"central processing unit"}}
+{"timestamp":"2026-06-07T20:05:49.693436Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"pass":true},"meta":{"id":"f14","type":"factual","want":"100"}}
+{"timestamp":"2026-06-07T20:07:24.571389Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"pass":true},"meta":{"id":"f15","type":"factual","want":"quicksort"}}
+{"timestamp":"2026-06-07T20:08:57.720515Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt01","type":"format"}}
+{"timestamp":"2026-06-07T20:10:16.351334Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt02","type":"format"}}
+{"timestamp":"2026-06-07T20:11:43.054365Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt03","type":"format"}}
+{"timestamp":"2026-06-07T20:11:54.432486Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt04","type":"format"}}
+{"timestamp":"2026-06-07T20:13:02.124079Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt05","type":"format"}}
+{"timestamp":"2026-06-07T20:13:11.213026Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"pass":true},"meta":{"id":"r01","type":"reasoning","want":"yes"}}
+{"timestamp":"2026-06-07T20:13:27.297708Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"pass":true},"meta":{"id":"r02","type":"reasoning","want":"24"}}
+{"timestamp":"2026-06-07T20:13:46.852472Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"pass":true},"meta":{"id":"r03","type":"reasoning","want":"5"}}
+{"timestamp":"2026-06-07T20:14:02.75199Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"pass":true},"meta":{"id":"r04","type":"reasoning","want":"equal"}}
+{"timestamp":"2026-06-07T20:19:57.814358Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"pass":false},"meta":{"id":"r05","type":"reasoning","want":"5"}}
+{"timestamp":"2026-06-07T20:25:29.804063Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"pass":true},"meta":{"id":"r06","type":"reasoning","want":"yes"}}
+{"timestamp":"2026-06-07T20:25:46.043236Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"pass":true},"meta":{"id":"r07","type":"reasoning","want":"32"}}
+{"timestamp":"2026-06-07T20:31:47.004652Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"pass":false},"meta":{"id":"r08","type":"reasoning","want":"18"}}
+{"timestamp":"2026-06-07T20:31:56.096379Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"pass":false},"meta":{"id":"r09","type":"reasoning","want":"false"}}
+{"timestamp":"2026-06-07T20:32:08.59268Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"pass":true},"meta":{"id":"r10","type":"reasoning","want":"9"}}
+{"timestamp":"2026-06-07T20:32:08.683568Z","benchmark":"bench-quality","provider":"ollama","model":"codellama:13b","metrics":{"exact_match":0.8,"format_pass":1,"overall_score":0.8,"reasoning_pass":0.7},"meta":{"hw":{"model":"Mac16,10","chip":"Apple M4","mem_gb":16,"os":"macOS 15.7.8","arch":"arm64"},"type":"summary"}}
+{"timestamp":"2026-06-07T21:35:16.203743Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"pass":true},"meta":{"id":"f01","type":"factual","want":"paris"}}
+{"timestamp":"2026-06-07T21:35:19.042321Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"pass":false},"meta":{"id":"f02","type":"factual","want":"h2o"}}
+{"timestamp":"2026-06-07T21:35:23.25845Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"pass":true},"meta":{"id":"f03","type":"factual","want":"1945"}}
+{"timestamp":"2026-06-07T21:35:27.58078Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"pass":true},"meta":{"id":"f04","type":"factual","want":"12"}}
+{"timestamp":"2026-06-07T21:35:28.527473Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"pass":true},"meta":{"id":"f05","type":"factual","want":"shakespeare"}}
+{"timestamp":"2026-06-07T21:35:29.349368Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"pass":true},"meta":{"id":"f06","type":"factual","want":"299792458"}}
+{"timestamp":"2026-06-07T21:35:30.180927Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"pass":false},"meta":{"id":"f07","type":"factual","want":"6"}}
+{"timestamp":"2026-06-07T21:35:32.222032Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"pass":true},"meta":{"id":"f08","type":"factual","want":"c"}}
+{"timestamp":"2026-06-07T21:35:33.108464Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"pass":true},"meta":{"id":"f09","type":"factual","want":"hypertext transfer protocol"}}
+{"timestamp":"2026-06-07T21:35:39.079575Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"pass":true},"meta":{"id":"f10","type":"factual","want":"mitochondria"}}
+{"timestamp":"2026-06-07T21:35:40.300174Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"pass":true},"meta":{"id":"f11","type":"factual","want":"2009"}}
+{"timestamp":"2026-06-07T21:35:41.889987Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"pass":true},"meta":{"id":"f12","type":"factual","want":"1024"}}
+{"timestamp":"2026-06-07T21:35:44.556908Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"pass":true},"meta":{"id":"f13","type":"factual","want":"central processing unit"}}
+{"timestamp":"2026-06-07T21:35:45.853172Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"pass":true},"meta":{"id":"f14","type":"factual","want":"100"}}
+{"timestamp":"2026-06-07T21:35:51.81779Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"pass":true},"meta":{"id":"f15","type":"factual","want":"quicksort"}}
+{"timestamp":"2026-06-07T21:35:52.977572Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt01","type":"format"}}
+{"timestamp":"2026-06-07T21:35:54.427882Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt02","type":"format"}}
+{"timestamp":"2026-06-07T21:35:55.905386Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt03","type":"format"}}
+{"timestamp":"2026-06-07T21:35:56.277274Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt04","type":"format"}}
+{"timestamp":"2026-06-07T21:35:57.728367Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt05","type":"format"}}
+{"timestamp":"2026-06-07T21:35:58.266666Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"pass":true},"meta":{"id":"r01","type":"reasoning","want":"yes"}}
+{"timestamp":"2026-06-07T21:35:58.789233Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"pass":true},"meta":{"id":"r02","type":"reasoning","want":"24"}}
+{"timestamp":"2026-06-07T21:35:59.369195Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"pass":true},"meta":{"id":"r03","type":"reasoning","want":"5"}}
+{"timestamp":"2026-06-07T21:36:01.770772Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"pass":true},"meta":{"id":"r04","type":"reasoning","want":"equal"}}
+{"timestamp":"2026-06-07T21:36:02.411837Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"pass":false},"meta":{"id":"r05","type":"reasoning","want":"5"}}
+{"timestamp":"2026-06-07T21:36:03.049324Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"pass":true},"meta":{"id":"r06","type":"reasoning","want":"yes"}}
+{"timestamp":"2026-06-07T21:36:03.568248Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"pass":true},"meta":{"id":"r07","type":"reasoning","want":"32"}}
+{"timestamp":"2026-06-07T21:36:04.201149Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"pass":true},"meta":{"id":"r08","type":"reasoning","want":"18"}}
+{"timestamp":"2026-06-07T21:36:10.232953Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"pass":true},"meta":{"id":"r09","type":"reasoning","want":"false"}}
+{"timestamp":"2026-06-07T21:36:10.698995Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"pass":true},"meta":{"id":"r10","type":"reasoning","want":"9"}}
+{"timestamp":"2026-06-07T21:36:10.730779Z","benchmark":"bench-quality","provider":"ollama","model":"gemma2:9b","metrics":{"exact_match":0.8666666666666667,"format_pass":1,"overall_score":0.9066666666666667,"reasoning_pass":0.9},"meta":{"hw":{"model":"Mac16,10","chip":"Apple M4","mem_gb":16,"os":"macOS 15.7.8","arch":"arm64"},"type":"summary"}}
+{"timestamp":"2026-06-07T21:39:46.093307Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"pass":true},"meta":{"id":"f01","type":"factual","want":"paris"}}
+{"timestamp":"2026-06-07T21:39:47.745717Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"pass":false},"meta":{"id":"f02","type":"factual","want":"h2o"}}
+{"timestamp":"2026-06-07T21:39:52.383964Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"pass":true},"meta":{"id":"f03","type":"factual","want":"1945"}}
+{"timestamp":"2026-06-07T21:39:54.968292Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"pass":true},"meta":{"id":"f04","type":"factual","want":"12"}}
+{"timestamp":"2026-06-07T21:39:58.163717Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"pass":true},"meta":{"id":"f05","type":"factual","want":"shakespeare"}}
+{"timestamp":"2026-06-07T21:39:58.776949Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"pass":true},"meta":{"id":"f06","type":"factual","want":"299792458"}}
+{"timestamp":"2026-06-07T21:40:00.684846Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"pass":false},"meta":{"id":"f07","type":"factual","want":"6"}}
+{"timestamp":"2026-06-07T21:40:03.716296Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"pass":true},"meta":{"id":"f08","type":"factual","want":"c"}}
+{"timestamp":"2026-06-07T21:40:05.844767Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"pass":true},"meta":{"id":"f09","type":"factual","want":"hypertext transfer protocol"}}
+{"timestamp":"2026-06-07T21:40:10.500907Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"pass":true},"meta":{"id":"f10","type":"factual","want":"mitochondria"}}
+{"timestamp":"2026-06-07T21:40:12.27888Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"pass":true},"meta":{"id":"f11","type":"factual","want":"2009"}}
+{"timestamp":"2026-06-07T21:40:14.359819Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"pass":true},"meta":{"id":"f12","type":"factual","want":"1024"}}
+{"timestamp":"2026-06-07T21:40:16.174613Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"pass":true},"meta":{"id":"f13","type":"factual","want":"central processing unit"}}
+{"timestamp":"2026-06-07T21:40:19.167896Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"pass":true},"meta":{"id":"f14","type":"factual","want":"100"}}
+{"timestamp":"2026-06-07T21:40:23.810677Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"pass":true},"meta":{"id":"f15","type":"factual","want":"quicksort"}}
+{"timestamp":"2026-06-07T21:40:24.637799Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt01","type":"format"}}
+{"timestamp":"2026-06-07T21:40:25.697224Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt02","type":"format"}}
+{"timestamp":"2026-06-07T21:40:26.580049Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt03","type":"format"}}
+{"timestamp":"2026-06-07T21:40:26.829913Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt04","type":"format"}}
+{"timestamp":"2026-06-07T21:40:27.708893Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt05","type":"format"}}
+{"timestamp":"2026-06-07T21:40:28.136269Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"pass":true},"meta":{"id":"r01","type":"reasoning","want":"yes"}}
+{"timestamp":"2026-06-07T21:40:28.564545Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"pass":true},"meta":{"id":"r02","type":"reasoning","want":"24"}}
+{"timestamp":"2026-06-07T21:40:28.947371Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"pass":true},"meta":{"id":"r03","type":"reasoning","want":"5"}}
+{"timestamp":"2026-06-07T21:40:30.898042Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"pass":true},"meta":{"id":"r04","type":"reasoning","want":"equal"}}
+{"timestamp":"2026-06-07T21:40:31.326743Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"pass":false},"meta":{"id":"r05","type":"reasoning","want":"5"}}
+{"timestamp":"2026-06-07T21:40:36.126593Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"pass":true},"meta":{"id":"r06","type":"reasoning","want":"yes"}}
+{"timestamp":"2026-06-07T21:40:36.559285Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"pass":true},"meta":{"id":"r07","type":"reasoning","want":"32"}}
+{"timestamp":"2026-06-07T21:40:36.987164Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"pass":true},"meta":{"id":"r08","type":"reasoning","want":"18"}}
+{"timestamp":"2026-06-07T21:40:41.758085Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"pass":true},"meta":{"id":"r09","type":"reasoning","want":"false"}}
+{"timestamp":"2026-06-07T21:40:42.143003Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"pass":true},"meta":{"id":"r10","type":"reasoning","want":"9"}}
+{"timestamp":"2026-06-07T21:40:42.177077Z","benchmark":"bench-quality","provider":"ollama","model":"qwen2.5:7b","metrics":{"exact_match":0.8666666666666667,"format_pass":1,"overall_score":0.9066666666666667,"reasoning_pass":0.9},"meta":{"hw":{"model":"Mac16,10","chip":"Apple M4","mem_gb":16,"os":"macOS 15.7.8","arch":"arm64"},"type":"summary"}}
+{"timestamp":"2026-06-07T21:44:13.526853Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"pass":true},"meta":{"id":"f01","type":"factual","want":"paris"}}
+{"timestamp":"2026-06-07T21:44:15.284372Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"pass":true},"meta":{"id":"f02","type":"factual","want":"h2o"}}
+{"timestamp":"2026-06-07T21:44:19.969862Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"pass":true},"meta":{"id":"f03","type":"factual","want":"1945"}}
+{"timestamp":"2026-06-07T21:44:23.622215Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"pass":true},"meta":{"id":"f04","type":"factual","want":"12"}}
+{"timestamp":"2026-06-07T21:44:26.718684Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"pass":true},"meta":{"id":"f05","type":"factual","want":"shakespeare"}}
+{"timestamp":"2026-06-07T21:44:27.918094Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"pass":false},"meta":{"id":"f06","type":"factual","want":"299792458"}}
+{"timestamp":"2026-06-07T21:44:28.417831Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"pass":false},"meta":{"id":"f07","type":"factual","want":"6"}}
+{"timestamp":"2026-06-07T21:44:31.005692Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"pass":true},"meta":{"id":"f08","type":"factual","want":"c"}}
+{"timestamp":"2026-06-07T21:44:35.172038Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"pass":true},"meta":{"id":"f09","type":"factual","want":"hypertext transfer protocol"}}
+{"timestamp":"2026-06-07T21:44:39.855388Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"pass":true},"meta":{"id":"f10","type":"factual","want":"mitochondria"}}
+{"timestamp":"2026-06-07T21:44:42.126694Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"pass":true},"meta":{"id":"f11","type":"factual","want":"2009"}}
+{"timestamp":"2026-06-07T21:44:44.951705Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"pass":true},"meta":{"id":"f12","type":"factual","want":"1024"}}
+{"timestamp":"2026-06-07T21:44:47.792249Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"pass":true},"meta":{"id":"f13","type":"factual","want":"central processing unit"}}
+{"timestamp":"2026-06-07T21:44:51.580242Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"pass":true},"meta":{"id":"f14","type":"factual","want":"100"}}
+{"timestamp":"2026-06-07T21:44:56.285454Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"pass":true},"meta":{"id":"f15","type":"factual","want":"quicksort"}}
+{"timestamp":"2026-06-07T21:44:57.535859Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt01","type":"format"}}
+{"timestamp":"2026-06-07T21:44:58.880199Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt02","type":"format"}}
+{"timestamp":"2026-06-07T21:45:00.316712Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt03","type":"format"}}
+{"timestamp":"2026-06-07T21:45:00.609411Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt04","type":"format"}}
+{"timestamp":"2026-06-07T21:45:01.767716Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt05","type":"format"}}
+{"timestamp":"2026-06-07T21:45:02.166472Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"pass":true},"meta":{"id":"r01","type":"reasoning","want":"yes"}}
+{"timestamp":"2026-06-07T21:45:03.030752Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"pass":true},"meta":{"id":"r02","type":"reasoning","want":"24"}}
+{"timestamp":"2026-06-07T21:45:03.566675Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"pass":true},"meta":{"id":"r03","type":"reasoning","want":"5"}}
+{"timestamp":"2026-06-07T21:45:08.105997Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"pass":false},"meta":{"id":"r04","type":"reasoning","want":"equal"}}
+{"timestamp":"2026-06-07T21:45:12.983797Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"pass":true},"meta":{"id":"r05","type":"reasoning","want":"5"}}
+{"timestamp":"2026-06-07T21:45:17.842828Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"pass":true},"meta":{"id":"r06","type":"reasoning","want":"yes"}}
+{"timestamp":"2026-06-07T21:45:19.554446Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"pass":true},"meta":{"id":"r07","type":"reasoning","want":"32"}}
+{"timestamp":"2026-06-07T21:45:20.040655Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"pass":true},"meta":{"id":"r08","type":"reasoning","want":"18"}}
+{"timestamp":"2026-06-07T21:45:24.763437Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"pass":true},"meta":{"id":"r09","type":"reasoning","want":"false"}}
+{"timestamp":"2026-06-07T21:45:25.072572Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"pass":true},"meta":{"id":"r10","type":"reasoning","want":"9"}}
+{"timestamp":"2026-06-07T21:45:25.104576Z","benchmark":"bench-quality","provider":"ollama","model":"mistral:7b","metrics":{"exact_match":0.8666666666666667,"format_pass":1,"overall_score":0.9066666666666667,"reasoning_pass":0.9},"meta":{"hw":{"model":"Mac16,10","chip":"Apple M4","mem_gb":16,"os":"macOS 15.7.8","arch":"arm64"},"type":"summary"}}
+{"timestamp":"2026-06-07T21:49:04.784733Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"pass":true},"meta":{"id":"f01","type":"factual","want":"paris"}}
+{"timestamp":"2026-06-07T21:49:07.163939Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"pass":false},"meta":{"id":"f02","type":"factual","want":"h2o"}}
+{"timestamp":"2026-06-07T21:49:13.480217Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"pass":true},"meta":{"id":"f03","type":"factual","want":"1945"}}
+{"timestamp":"2026-06-07T21:49:14.481769Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"pass":true},"meta":{"id":"f04","type":"factual","want":"12"}}
+{"timestamp":"2026-06-07T21:49:19.069011Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"pass":true},"meta":{"id":"f05","type":"factual","want":"shakespeare"}}
+{"timestamp":"2026-06-07T21:49:19.895637Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"pass":true},"meta":{"id":"f06","type":"factual","want":"299792458"}}
+{"timestamp":"2026-06-07T21:49:23.068911Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"pass":true},"meta":{"id":"f07","type":"factual","want":"6"}}
+{"timestamp":"2026-06-07T21:49:29.374532Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"pass":true},"meta":{"id":"f08","type":"factual","want":"c"}}
+{"timestamp":"2026-06-07T21:49:31.571918Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"pass":true},"meta":{"id":"f09","type":"factual","want":"hypertext transfer protocol"}}
+{"timestamp":"2026-06-07T21:49:37.80347Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"pass":true},"meta":{"id":"f10","type":"factual","want":"mitochondria"}}
+{"timestamp":"2026-06-07T21:49:42.259164Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"pass":true},"meta":{"id":"f11","type":"factual","want":"2009"}}
+{"timestamp":"2026-06-07T21:49:46.635011Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"pass":true},"meta":{"id":"f12","type":"factual","want":"1024"}}
+{"timestamp":"2026-06-07T21:49:49.305884Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"pass":false},"meta":{"id":"f13","type":"factual","want":"central processing unit"}}
+{"timestamp":"2026-06-07T21:49:50.951276Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"pass":true},"meta":{"id":"f14","type":"factual","want":"100"}}
+{"timestamp":"2026-06-07T21:49:57.432992Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"pass":true},"meta":{"id":"f15","type":"factual","want":"quicksort"}}
+{"timestamp":"2026-06-07T21:49:59.287606Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt01","type":"format"}}
+{"timestamp":"2026-06-07T21:50:01.193362Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt02","type":"format"}}
+{"timestamp":"2026-06-07T21:50:03.702884Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt03","type":"format"}}
+{"timestamp":"2026-06-07T21:50:04.454369Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt04","type":"format"}}
+{"timestamp":"2026-06-07T21:50:06.125371Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt05","type":"format"}}
+{"timestamp":"2026-06-07T21:50:07.35564Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"pass":true},"meta":{"id":"r01","type":"reasoning","want":"yes"}}
+{"timestamp":"2026-06-07T21:50:08.523277Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"pass":true},"meta":{"id":"r02","type":"reasoning","want":"24"}}
+{"timestamp":"2026-06-07T21:50:09.702914Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"pass":false},"meta":{"id":"r03","type":"reasoning","want":"5"}}
+{"timestamp":"2026-06-07T21:50:16.630426Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"pass":false},"meta":{"id":"r04","type":"reasoning","want":"equal"}}
+{"timestamp":"2026-06-07T21:50:17.817059Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"pass":false},"meta":{"id":"r05","type":"reasoning","want":"5"}}
+{"timestamp":"2026-06-07T21:50:20.246532Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"pass":false},"meta":{"id":"r06","type":"reasoning","want":"yes"}}
+{"timestamp":"2026-06-07T21:50:21.417684Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"pass":true},"meta":{"id":"r07","type":"reasoning","want":"32"}}
+{"timestamp":"2026-06-07T21:50:22.271964Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"pass":true},"meta":{"id":"r08","type":"reasoning","want":"18"}}
+{"timestamp":"2026-06-07T21:50:29.196206Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"pass":true},"meta":{"id":"r09","type":"reasoning","want":"false"}}
+{"timestamp":"2026-06-07T21:50:30.362717Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"pass":true},"meta":{"id":"r10","type":"reasoning","want":"9"}}
+{"timestamp":"2026-06-07T21:50:30.391697Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.1:8b","metrics":{"exact_match":0.8666666666666667,"format_pass":1,"overall_score":0.7866666666666666,"reasoning_pass":0.6},"meta":{"hw":{"model":"Mac16,10","chip":"Apple M4","mem_gb":16,"os":"macOS 15.7.8","arch":"arm64"},"type":"summary"}}
+{"timestamp":"2026-06-07T21:54:36.064163Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"pass":true},"meta":{"id":"f01","type":"factual","want":"paris"}}
+{"timestamp":"2026-06-07T21:54:39.360291Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"pass":true},"meta":{"id":"f02","type":"factual","want":"h2o"}}
+{"timestamp":"2026-06-07T21:54:42.727126Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"pass":true},"meta":{"id":"f03","type":"factual","want":"1945"}}
+{"timestamp":"2026-06-07T21:54:45.003266Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"pass":true},"meta":{"id":"f04","type":"factual","want":"12"}}
+{"timestamp":"2026-06-07T21:54:48.370378Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"pass":true},"meta":{"id":"f05","type":"factual","want":"shakespeare"}}
+{"timestamp":"2026-06-07T21:54:49.179008Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"pass":false},"meta":{"id":"f06","type":"factual","want":"299792458"}}
+{"timestamp":"2026-06-07T21:54:52.527031Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"pass":false},"meta":{"id":"f07","type":"factual","want":"6"}}
+{"timestamp":"2026-06-07T21:54:55.885207Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"pass":true},"meta":{"id":"f08","type":"factual","want":"c"}}
+{"timestamp":"2026-06-07T21:54:59.174405Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"pass":true},"meta":{"id":"f09","type":"factual","want":"hypertext transfer protocol"}}
+{"timestamp":"2026-06-07T21:55:02.504737Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"pass":true},"meta":{"id":"f10","type":"factual","want":"mitochondria"}}
+{"timestamp":"2026-06-07T21:55:05.236382Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"pass":true},"meta":{"id":"f11","type":"factual","want":"2009"}}
+{"timestamp":"2026-06-07T21:55:08.6546Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"pass":true},"meta":{"id":"f12","type":"factual","want":"1024"}}
+{"timestamp":"2026-06-07T21:55:10.769003Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"pass":true},"meta":{"id":"f13","type":"factual","want":"central processing unit"}}
+{"timestamp":"2026-06-07T21:55:14.183096Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"pass":true},"meta":{"id":"f14","type":"factual","want":"100"}}
+{"timestamp":"2026-06-07T21:55:17.672395Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"pass":true},"meta":{"id":"f15","type":"factual","want":"quicksort"}}
+{"timestamp":"2026-06-07T21:55:19.313522Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt01","type":"format"}}
+{"timestamp":"2026-06-07T21:55:20.578624Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt02","type":"format"}}
+{"timestamp":"2026-06-07T21:55:22.043658Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt03","type":"format"}}
+{"timestamp":"2026-06-07T21:55:27.294351Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt04","type":"format"}}
+{"timestamp":"2026-06-07T21:55:31.028061Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"fail_reason":"word count 55 \u003e max 25","pass":false},"meta":{"id":"fmt05","type":"format"}}
+{"timestamp":"2026-06-07T21:55:33.67566Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"pass":true},"meta":{"id":"r01","type":"reasoning","want":"yes"}}
+{"timestamp":"2026-06-07T21:55:34.484923Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"pass":true},"meta":{"id":"r02","type":"reasoning","want":"24"}}
+{"timestamp":"2026-06-07T21:55:38.419934Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"pass":true},"meta":{"id":"r03","type":"reasoning","want":"5"}}
+{"timestamp":"2026-06-07T21:55:42.319192Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"pass":true},"meta":{"id":"r04","type":"reasoning","want":"equal"}}
+{"timestamp":"2026-06-07T21:55:46.256079Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"pass":false},"meta":{"id":"r05","type":"reasoning","want":"5"}}
+{"timestamp":"2026-06-07T21:55:50.201203Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"pass":true},"meta":{"id":"r06","type":"reasoning","want":"yes"}}
+{"timestamp":"2026-06-07T21:55:51.039085Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"pass":true},"meta":{"id":"r07","type":"reasoning","want":"32"}}
+{"timestamp":"2026-06-07T21:55:52.379388Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"pass":true},"meta":{"id":"r08","type":"reasoning","want":"18"}}
+{"timestamp":"2026-06-07T21:55:56.27846Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"pass":true},"meta":{"id":"r09","type":"reasoning","want":"false"}}
+{"timestamp":"2026-06-07T21:55:57.087714Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"pass":true},"meta":{"id":"r10","type":"reasoning","want":"9"}}
+{"timestamp":"2026-06-07T21:55:57.115859Z","benchmark":"bench-quality","provider":"ollama","model":"phi3.5:3.8b","metrics":{"exact_match":0.8666666666666667,"format_pass":0.8,"overall_score":0.8666666666666667,"reasoning_pass":0.9},"meta":{"hw":{"model":"Mac16,10","chip":"Apple M4","mem_gb":16,"os":"macOS 15.7.8","arch":"arm64"},"type":"summary"}}
+{"timestamp":"2026-06-07T22:04:38.67536Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"pass":true},"meta":{"id":"f01","type":"factual","want":"paris"}}
+{"timestamp":"2026-06-07T22:04:39.666603Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"pass":true},"meta":{"id":"f02","type":"factual","want":"h2o"}}
+{"timestamp":"2026-06-07T22:04:42.403555Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"pass":true},"meta":{"id":"f03","type":"factual","want":"1945"}}
+{"timestamp":"2026-06-07T22:04:42.801751Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"pass":true},"meta":{"id":"f04","type":"factual","want":"12"}}
+{"timestamp":"2026-06-07T22:04:44.158089Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"pass":true},"meta":{"id":"f05","type":"factual","want":"shakespeare"}}
+{"timestamp":"2026-06-07T22:04:44.509246Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"pass":false},"meta":{"id":"f06","type":"factual","want":"299792458"}}
+{"timestamp":"2026-06-07T22:04:45.464324Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"pass":true},"meta":{"id":"f07","type":"factual","want":"6"}}
+{"timestamp":"2026-06-07T22:04:48.183912Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"pass":true},"meta":{"id":"f08","type":"factual","want":"c"}}
+{"timestamp":"2026-06-07T22:04:48.573185Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"pass":true},"meta":{"id":"f09","type":"factual","want":"hypertext transfer protocol"}}
+{"timestamp":"2026-06-07T22:04:51.278683Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"pass":true},"meta":{"id":"f10","type":"factual","want":"mitochondria"}}
+{"timestamp":"2026-06-07T22:04:52.26931Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"pass":true},"meta":{"id":"f11","type":"factual","want":"2009"}}
+{"timestamp":"2026-06-07T22:04:52.994854Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"pass":true},"meta":{"id":"f12","type":"factual","want":"1024"}}
+{"timestamp":"2026-06-07T22:04:53.75231Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"pass":true},"meta":{"id":"f13","type":"factual","want":"central processing unit"}}
+{"timestamp":"2026-06-07T22:04:54.336315Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"pass":true},"meta":{"id":"f14","type":"factual","want":"100"}}
+{"timestamp":"2026-06-07T22:04:56.808386Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"pass":true},"meta":{"id":"f15","type":"factual","want":"quicksort"}}
+{"timestamp":"2026-06-07T22:04:57.462176Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt01","type":"format"}}
+{"timestamp":"2026-06-07T22:04:58.202111Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt02","type":"format"}}
+{"timestamp":"2026-06-07T22:04:59.179661Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt03","type":"format"}}
+{"timestamp":"2026-06-07T22:04:59.458822Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt04","type":"format"}}
+{"timestamp":"2026-06-07T22:05:00.068645Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt05","type":"format"}}
+{"timestamp":"2026-06-07T22:05:00.461081Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"pass":true},"meta":{"id":"r01","type":"reasoning","want":"yes"}}
+{"timestamp":"2026-06-07T22:05:00.831032Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"pass":true},"meta":{"id":"r02","type":"reasoning","want":"24"}}
+{"timestamp":"2026-06-07T22:05:01.200274Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"pass":true},"meta":{"id":"r03","type":"reasoning","want":"5"}}
+{"timestamp":"2026-06-07T22:05:02.815394Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"pass":true},"meta":{"id":"r04","type":"reasoning","want":"equal"}}
+{"timestamp":"2026-06-07T22:05:03.185167Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"pass":false},"meta":{"id":"r05","type":"reasoning","want":"5"}}
+{"timestamp":"2026-06-07T22:05:05.517039Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"pass":true},"meta":{"id":"r06","type":"reasoning","want":"yes"}}
+{"timestamp":"2026-06-07T22:05:05.884972Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"pass":true},"meta":{"id":"r07","type":"reasoning","want":"32"}}
+{"timestamp":"2026-06-07T22:05:06.175454Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"pass":true},"meta":{"id":"r08","type":"reasoning","want":"18"}}
+{"timestamp":"2026-06-07T22:05:09.049999Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"pass":true},"meta":{"id":"r09","type":"reasoning","want":"false"}}
+{"timestamp":"2026-06-07T22:05:09.417482Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"pass":true},"meta":{"id":"r10","type":"reasoning","want":"9"}}
+{"timestamp":"2026-06-07T22:05:09.449188Z","benchmark":"bench-quality","provider":"ollama","model":"llama3.2:3b","metrics":{"exact_match":0.9333333333333333,"format_pass":1,"overall_score":0.9333333333333333,"reasoning_pass":0.9},"meta":{"hw":{"model":"Mac16,10","chip":"Apple M4","mem_gb":16,"os":"macOS 15.7.8","arch":"arm64"},"type":"summary"}}
+{"timestamp":"2026-06-07T22:07:04.611566Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"pass":true},"meta":{"id":"f01","type":"factual","want":"paris"}}
+{"timestamp":"2026-06-07T22:07:05.334155Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"pass":false},"meta":{"id":"f02","type":"factual","want":"h2o"}}
+{"timestamp":"2026-06-07T22:07:06.060704Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"pass":true},"meta":{"id":"f03","type":"factual","want":"1945"}}
+{"timestamp":"2026-06-07T22:07:06.837788Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"pass":true},"meta":{"id":"f04","type":"factual","want":"12"}}
+{"timestamp":"2026-06-07T22:07:07.642142Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"pass":true},"meta":{"id":"f05","type":"factual","want":"shakespeare"}}
+{"timestamp":"2026-06-07T22:07:08.284869Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"pass":true},"meta":{"id":"f06","type":"factual","want":"299792458"}}
+{"timestamp":"2026-06-07T22:07:08.873804Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"pass":false},"meta":{"id":"f07","type":"factual","want":"6"}}
+{"timestamp":"2026-06-07T22:07:12.922371Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"pass":true},"meta":{"id":"f08","type":"factual","want":"c"}}
+{"timestamp":"2026-06-07T22:07:13.540868Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"pass":true},"meta":{"id":"f09","type":"factual","want":"hypertext transfer protocol"}}
+{"timestamp":"2026-06-07T22:07:17.564229Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"pass":false},"meta":{"id":"f10","type":"factual","want":"mitochondria"}}
+{"timestamp":"2026-06-07T22:07:21.608065Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"pass":false},"meta":{"id":"f11","type":"factual","want":"2009"}}
+{"timestamp":"2026-06-07T22:07:22.849345Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"pass":false},"meta":{"id":"f12","type":"factual","want":"1024"}}
+{"timestamp":"2026-06-07T22:07:23.415279Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"pass":true},"meta":{"id":"f13","type":"factual","want":"central processing unit"}}
+{"timestamp":"2026-06-07T22:07:24.362705Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"pass":true},"meta":{"id":"f14","type":"factual","want":"100"}}
+{"timestamp":"2026-06-07T22:07:28.362649Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"pass":false},"meta":{"id":"f15","type":"factual","want":"quicksort"}}
+{"timestamp":"2026-06-07T22:07:29.217059Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt01","type":"format"}}
+{"timestamp":"2026-06-07T22:07:30.258657Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt02","type":"format"}}
+{"timestamp":"2026-06-07T22:07:31.526983Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt03","type":"format"}}
+{"timestamp":"2026-06-07T22:07:38.335763Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt04","type":"format"}}
+{"timestamp":"2026-06-07T22:07:39.372585Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"fail_reason":"","pass":true},"meta":{"id":"fmt05","type":"format"}}
+{"timestamp":"2026-06-07T22:07:39.685674Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"pass":true},"meta":{"id":"r01","type":"reasoning","want":"yes"}}
+{"timestamp":"2026-06-07T22:07:40.107857Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"pass":true},"meta":{"id":"r02","type":"reasoning","want":"24"}}
+{"timestamp":"2026-06-07T22:07:44.209942Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"pass":false},"meta":{"id":"r03","type":"reasoning","want":"5"}}
+{"timestamp":"2026-06-07T22:07:48.273182Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"pass":false},"meta":{"id":"r04","type":"reasoning","want":"equal"}}
+{"timestamp":"2026-06-07T22:07:52.341141Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"pass":false},"meta":{"id":"r05","type":"reasoning","want":"5"}}
+{"timestamp":"2026-06-07T22:07:56.455385Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"pass":false},"meta":{"id":"r06","type":"reasoning","want":"yes"}}
+{"timestamp":"2026-06-07T22:08:00.575173Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"pass":false},"meta":{"id":"r07","type":"reasoning","want":"32"}}
+{"timestamp":"2026-06-07T22:08:01.011361Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"pass":true},"meta":{"id":"r08","type":"reasoning","want":"18"}}
+{"timestamp":"2026-06-07T22:08:05.108396Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"pass":false},"meta":{"id":"r09","type":"reasoning","want":"false"}}
+{"timestamp":"2026-06-07T22:08:09.245512Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"pass":false},"meta":{"id":"r10","type":"reasoning","want":"9"}}
+{"timestamp":"2026-06-07T22:08:09.279473Z","benchmark":"bench-quality","provider":"ollama","model":"gemma4:latest","metrics":{"exact_match":0.6,"format_pass":1,"overall_score":0.56,"reasoning_pass":0.3},"meta":{"hw":{"model":"Mac16,10","chip":"Apple M4","mem_gb":16,"os":"macOS 15.7.8","arch":"arm64"},"type":"summary"}}

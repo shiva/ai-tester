@@ -85,7 +85,7 @@ func main() {
 		ollamaURL    = flag.String("ollama-url", "http://localhost:11434", "Ollama base URL")
 		omlxURL      = flag.String("omlx-url", "http://localhost:8080", "oMLX base URL")
 		resultsDir   = flag.String("results", "results", "output directory")
-		timeout      = flag.Duration("timeout", 10*time.Minute, "per-request timeout")
+		timeout      = flag.Duration("timeout", 3*time.Minute, "per-request timeout")
 		noUnload     = flag.Bool("no-unload", false, "skip unloading model from memory after run (ollama only)")
 	)
 	flag.Parse()
